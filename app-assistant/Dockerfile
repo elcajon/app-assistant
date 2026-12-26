@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.1
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
 
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
@@ -6,10 +6,10 @@ FROM ${BUILD_FROM}
 # Set S6 verbosity level
 ENV S6_VERBOSITY="1"
 
-# renovate: datasource=repology depName=python3 packageName=alpine_3_24/python3 versioning=loose
+# renovate: datasource=repology depName=python3 packageName=alpine_3_25/python3 versioning=loose
 ARG PYTHON3_VERSION="3.14.11-r0"
-# renovate: datasource=repology depName=py3-yaml packageName=alpine_3_24/py3-yaml versioning=loose
-ARG PY3_YAML_VERSION="6.0.3-r2"
+# renovate: datasource=repology depName=py3-yaml packageName=alpine_3_25/py3-yaml versioning=loose
+ARG PY3_YAML_VERSION="6.0.4-r0"
 
 # Setup base
 # hadolint ignore=DL3018
