@@ -31,12 +31,12 @@ Four sessions, so that a failure early on stops the riskier parts:
 
 1. **Devcontainer, amd64**: installation, ingress, store shapes and backup
    checks. Nothing is migrated yet.
-2. **Devcontainer, amd64**: migrations with a throwaway app, first to an absent
+1. **Devcontainer, amd64**: migrations with a throwaway app, first to an absent
    and then to an existing target, followed by the interruption, restart,
    reconnect and failure cases. Restore the backup between cases.
-3. **HAOS in a virtual machine**: repeat session 2, then migrate Cloudflared
+1. **HAOS in a virtual machine**: repeat session 2, then migrate Cloudflared
    with a separate test tunnel, never with the one in production.
-4. **aarch64**, for example a Raspberry Pi with a spare SD card: installation
+1. **aarch64**, for example a Raspberry Pi with a spare SD card: installation
    and one complete migration.
 
 Do not migrate a production installation before sessions 1 to 3 have passed.
