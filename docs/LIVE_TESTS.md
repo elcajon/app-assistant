@@ -31,6 +31,6 @@ plan fingerprint with every result. Redact credentials before sharing logs.
 ## Automated UI smoke test
 
 `tests/ui-smoke.cjs` uses Playwright with simulated HTTP responses. CI installs
-Playwright 1.62.1 and Chromium and runs it alongside the Python test job. It
-checks the ingress URL prefix, preview, explicit confirmation, page reload,
-mobile overflow and reconnection. This is not a live Supervisor test.
+Playwright and Chromium and runs it alongside the Python test job. It checks
+the ingress URL prefix, preview, explicit confirmation, page reload, mobile
+overflow and reconnection. This is not a live Supervisor test.
