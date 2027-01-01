@@ -34,7 +34,7 @@ HEALTHCHECK \
     --interval=30s \
     --timeout=10s \
     --retries=3 \
-    CMD python3 /usr/lib/app-assistant/healthcheck.py || exit 1
+    CMD ["python3", "/usr/lib/app-assistant/healthcheck.py"]
 
 # Build arguments
 ARG BUILD_ARCH
