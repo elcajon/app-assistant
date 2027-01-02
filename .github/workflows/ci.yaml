@@ -22,4 +22,4 @@ jobs:
     uses: ./.github/workflows/tests.yaml
   workflows:
     needs: tests
-    uses: homeassistant-apps/workflows/.github/workflows/addon-ci.yaml@a5efc479895f3cf107a682b6d49b9de70a615517 # main
+    uses: homeassistant-apps/workflows/.github/workflows/addon-ci.yaml@3b488c520957bca387b9036f463af4226795758d # main
